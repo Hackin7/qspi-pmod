@@ -116,7 +116,7 @@
 				)
 			)
 		)
-		(property "Value" "W25Q128JVSIM"
+		(property "Value" "W25Q128JVSIQ"
 			(at 0 3.56 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -152,7 +152,7 @@
 				)
 			)
 		)
-		(property "MPN" "W25Q128JVSIM"
+		(property "MPN" "W25Q128JVSIQ"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
